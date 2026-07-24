@@ -1,0 +1,6 @@
+{
+  "name": "Invoice and PO Comparator",
+  "description": "A dashboard for real estate agents to compare received invoices against generated purchase orders with detailed AI-driven comparison analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
